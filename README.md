@@ -5,7 +5,9 @@
 - <b>TBD</b>
   - 
 - <b>TBD</b>
- </b></i>
+  -
+<h2>📃 Certifications</h2>
+
 - <b>TBD</b>
   - 
 - <b>TBD</b>
