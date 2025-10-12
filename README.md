@@ -1,4 +1,4 @@
-<h1>Hi, I'm Zach! <br/><a href="https://github.com/ZachV24">Programmer</a>, <a href="https://www.linkedin.com/in/zachary-vitko/">Cybersecurity Beginner</a>, <a 
+<h1>Hi, I'm Zach! <br/><a href="https://github.com/ZachV24">Programmer</a>, <a href="https://www.linkedin.com/in/zachary-vitko/">Cybersecurity Beginner</a>,
 
 <h2>👨‍💻 CyberSecurity Projects:</h2>
 
