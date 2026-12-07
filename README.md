@@ -8,11 +8,11 @@
   -
 <h2>📃 Certifications</h2>
 
-- <b>TBD</b>
+- <b>CompTIA A+ ce</b>
   - 
-- <b>TBD</b>
+- <b>CompTIA Security+ ce</b>
   - 
-- <b>TBD</b>
+- <b>TryHackMe SAL 1</b>
   - 
 
 <h2> 🤳 Connect with me:</h2>
