@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 CyberSecurity Projects:</h2>
 
-- <b>TBD</b>
+- <b><a href="https://github.com">100 Days of Code – Python Scripts Collection</a></b>
   - 
 - <b>TBD</b>
   -
